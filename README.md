@@ -1,5 +1,6 @@
 Bad Apple!! eBPF/XDP Telnet Streamer
 ====================================
+(proudly hosted on freestyle.sh)
 
 What is it?
 -----------
@@ -7,6 +8,10 @@ A driver-level video streaming service that serves the Bad Apple animation
 over TCP port 23 (Telnet) directly from the XDP network hook via XDP_TX.
 Zero user-space runtime overhead; TCP handshake and packet generation are
 handled entirely within the BPF subsystem.
+
+Preview
+-------
+2602:f470:40:1:6e1b:540d:4be0:5d82 no pass and login (telnet)
 
 Requirements
 ------------
